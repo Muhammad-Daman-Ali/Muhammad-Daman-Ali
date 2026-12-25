@@ -1,46 +1,83 @@
-<div align="center">
+![Muhammad Daman Ali - Cybersecurity](banner.png)
 
-<img src="banner.png" alt="Anonymous Internship" width="100%">
+<h1 align="center">Muhammad Daman Ali</h1>
 
-[![Apply Now](https://img.shields.io/badge/APPLY%20NOW-000000?style=for-the-badge)](https://anonymousinternship.s.gy/)
-[![WhatsApp Channel](https://img.shields.io/badge/WhatsApp%20Channel-Join%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb9s3TCIHphAYjlEIr33)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow%20Us-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anonymousinternship/)
+<h3 align="center">Cybersecurity Enthusiast | Aspiring Red Teamer | Developer</h3>
 
-</div>
+<p align="center">
+  <b>Learn • Build • Secure • Innovate</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/unforgound">
+    <img src="https://img.shields.io/badge/GitHub-@unforgound-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/unforgound">
+    <img src="https://img.shields.io/badge/Organization-Unforgound-0969DA?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-## About Us
+## 👨‍💻 About Me
 
-**Anonymous Internship** is an official internship program for students who want to learn, practice, and grow through real tasks and professional guidance.
+I'm **Muhammad Daman Ali**, a passionate cybersecurity enthusiast with an interest in ethical hacking, Red Team operations, computer networking, Linux, and software development.
 
-Applications for **Batch 1** are now open. The first 2 batches are **FREE**, after that the fee is **$2**.
+I believe in learning through experimentation, building meaningful projects, and continuously exploring the evolving world of technology.
 
-> ⚠️ If anyone asks for money for the first 2 batches, we are not responsible. Only open our official links.
+My journey is driven by curiosity, creativity, and a commitment to responsible cybersecurity.
 
-## Batch 1 Dates
+## 🛡️ Certification
 
-- **Last Date to Apply:** 30th December 2026
-- **Internship Starts:** 1st January 2027
-- **Duration:** 1 Month
+**Introduction to Critical Infrastructure Protection (ICIP)**
 
-## Apply Now
+- Issued by: OPSWAT Academy
+- CPE Credits: 0.50
+- Issued: December 25, 2026
 
-Apply online through the official application page:
+[🏅 Verify My Certificate](https://learn.opswatacademy.com/certificate/Hfld52LE2A)
 
-[![Apply for Batch 1](https://img.shields.io/badge/APPLY%20FOR%20BATCH%201-000000?style=for-the-badge)](https://anonymousinternship.s.gy/)
+## 🚀 My Work
 
-## Privacy
+I enjoy building projects, exploring new ideas, and contributing to the technology community.
 
-Your information is kept private and is used only for your application and offer letter.
+**Explore my GitHub Organization:**
 
-## Official Links
+<p align="center">
+  <a href="https://github.com/unforgound">
+    <img src="https://img.shields.io/badge/UNFORGOUND-Explore%20Organization-0A66C2?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-- **Apply Now:** https://anonymousinternship.s.gy/
-- **Instagram:** https://www.instagram.com/anonymousinternship/
-- **Facebook:** https://www.facebook.com/profile.php?id=61597407373563
-- **WhatsApp Channel:** https://whatsapp.com/channel/0029Vb9s3TCIHphAYjlEIr33
-- **GitHub:** https://github.com/anonymousinternshipofficial
-- **LinkedIn:** https://www.linkedin.com/in/anonymous-internship-a18a7a456/
-- **YouTube:** https://www.youtube.com/@anonymousinternship
-- **TikTok:** https://www.tiktok.com/@anonymousinternship
+## 🎯 My Interests
+
+- Cybersecurity & Ethical Hacking
+- Red Team Fundamentals
+- Network Security
+- Critical Infrastructure Protection
+- Linux & Open Source
+- Software Development
+
+## 📜 Training & Experience
+
+- Cyberster Internship — Batch 03 (Red Team)
+- Cybersecurity Course — PNY Trainings (In Progress)
+- Claude AI Coaching & Hands-on Practice — PNY Trainings
+
+## 🤝 Connect With Me
+
+- **GitHub:** [@unforgound](https://github.com/unforgound)
+- **Organization:** [Unforgound](https://github.com/unforgound)
+- **Email:** ethicalsecurityinternship@gmail.com
+
+---
+
+<p align="center">
+  <b>LEARN • BUILD • SECURE</b>
+  <br/>
+  <i>"Learning never stops. Every challenge is an opportunity to grow."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! 🚀
+</p>
